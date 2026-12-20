@@ -1,0 +1,22 @@
+name: camiguin_travel
+description: Camiguin Travel — White Island homepage built from the Figma redesign.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.2.1
+  youtube_player_iframe: ^5.2.1
+  url_launcher: ^6.3.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
